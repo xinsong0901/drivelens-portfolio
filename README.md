@@ -8,6 +8,6 @@ Edit HTML/CSS/JavaScript or replace approved assets, preview with `python -m htt
 ## Content and attribution
 Keep the WorldLens Figure 5 attribution and CC BY-SA 4.0 notice beside the research screenshot. Bibliography: REFERENCES.md. The creator supplied the Overview illustration; third-party illustration rights are not independently verified by this repository. No Waymo assets or affiliation are claimed.
 
-The application source repository is not yet published. Do not replace its placeholder with this portfolio repository. The demonstration video remains deferred; script.js contains the optional future source/video URL configuration.
+Official application source: [xinsong0901/DriveLens](https://github.com/xinsong0901/DriveLens). The top “View on GitHub” button links directly to this repository. This portfolio repository remains separate. The demonstration video remains deferred; script.js contains the optional future video URL configuration.
 
 No build packages, secrets, application subscriber records or cloud configuration are required.
